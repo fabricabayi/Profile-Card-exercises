@@ -1,0 +1,26 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WELCOME TO MY HOMEPAGE</title>
+<link rel ="stylesheet" href="style.css">
+<style>
+div{
+    font-size: large;
+    color: darkgreen;
+    text-align: center;
+}
+p{
+    font-size: medium;
+    color: black;
+}
+h1::before{ content: "WELCOME TO MY HOMEPAGE
+    use the menu to select diffheets";
+ display : block; }
+ </style>
+ </head>
+ <body>
+        <div>
+            <h1>WELCOME TO MY HOMEPAGE</h1>
+            <p>Here you can find all the information about me, my hobbies, my work and my contact details.</p>
+            <p>Feel free to explore and get to know me better!</p>
